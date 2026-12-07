@@ -4,7 +4,7 @@
 Je dirige des projets logiciels en équipe, je conçois leur architecture et je livre du code testé.
 Je cherche un **stage en génie informatique**, puis un premier emploi à la fin de mon baccalauréat.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ckevin--sawadogo.github.io-0F766E?style=for-the-badge&logo=githubpages&logoColor=white)](https://ckevin-sawadogo.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Voir%20mon%20site-0F766E?style=for-the-badge&logo=githubpages&logoColor=white)](https://ckevin-sawadogo.github.io)
 [![Courriel](https://img.shields.io/badge/Gmail-christiansawadogo%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christiansawadogo@gmail.com)
 ![Saguenay, QC](https://img.shields.io/badge/Saguenay-QC%2C%20Canada-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
 
@@ -40,4 +40,4 @@ Baccalauréat en génie informatique, UQAC (en cours).
 ### Me joindre
 
 [![Écrivez-moi](https://img.shields.io/badge/%C3%89crivez--moi-christiansawadogo%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christiansawadogo@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Mon%20portfolio-ckevin--sawadogo.github.io-0F766E?style=for-the-badge&logo=githubpages&logoColor=white)](https://ckevin-sawadogo.github.io)
+[![Portfolio](https://img.shields.io/badge/Mon%20portfolio-Voir%20le%20site-0F766E?style=for-the-badge&logo=githubpages&logoColor=white)](https://ckevin-sawadogo.github.io)
