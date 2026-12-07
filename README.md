@@ -3,7 +3,7 @@
 Étudiant au baccalauréat en **génie informatique** à l'Université du Québec à Chicoutimi (UQAC), à Saguenay.
 Je cherche un **stage en génie informatique** et, à la fin de mon baccalauréat, un premier emploi en développement logiciel.
 
-[![Courriel](https://img.shields.io/badge/Gmail-christiansawadogo%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christiansawadogo@gmail.com)
+[![Courriel](https://img.shields.io/badge/Gmail-christiankevinsawadogo%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christiankevinsawadogo@gmail.com)
 ![Saguenay, QC](https://img.shields.io/badge/Saguenay-QC%2C%20Canada-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Ouvert aux stages](https://img.shields.io/badge/Ouvert%20aux-stages-2EA44F?style=for-the-badge)
 
@@ -33,4 +33,4 @@ Je cherche un **stage en génie informatique** et, à la fin de mon baccalauréa
 
 ### Me joindre
 
-[![Écrivez-moi](https://img.shields.io/badge/%C3%89crivez--moi-christiansawadogo%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christiansawadogo@gmail.com)
+[![Écrivez-moi](https://img.shields.io/badge/%C3%89crivez--moi-christiankevinsawadogo%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christiankevinsawadogo@gmail.com)
