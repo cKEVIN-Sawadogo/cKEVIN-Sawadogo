@@ -7,6 +7,7 @@ Je cherche un **stage d'été 2027**, puis un premier emploi à la fin de mon ba
 [![Portfolio](https://img.shields.io/badge/Mon%20portfolio-ckevin--sawadogo.github.io-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://ckevin-sawadogo.github.io)
 [![CV](https://img.shields.io/badge/CV-PDF-14213D?style=for-the-badge&logo=readthedocs&logoColor=white)](https://ckevin-sawadogo.github.io/cv/christian-sawadogo-cv-fr.pdf)
 [![Courriel](https://img.shields.io/badge/Courriel-christiankevinsawadogo%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christiankevinsawadogo@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-christian--kevin--sawadogo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christian-kevin-sawadogo/)
 ![Saguenay, QC](https://img.shields.io/badge/Saguenay-QC%2C%20Canada-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 [![Technologies](https://skillicons.dev/icons?i=python,flask,react,php,laravel,postgres,mysql,docker,cpp,java,astro,git,githubactions,linux)](https://skillicons.dev)
@@ -58,4 +59,5 @@ Computer engineering student at UQAC (Quebec, Canada), graduating in Winter 2028
 ### Me joindre
 
 [![Écrivez-moi](https://img.shields.io/badge/%C3%89crivez--moi-christiankevinsawadogo%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christiankevinsawadogo@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Me%20suivre-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christian-kevin-sawadogo/)
 [![Portfolio](https://img.shields.io/badge/Mon%20portfolio-Voir%20le%20site-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://ckevin-sawadogo.github.io)
